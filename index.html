@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b16">
+<title>Aniversário do Arthur | Presença confirmada?</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--green:#00e676;--lime:#b7ff3c;--gold:#ffd45a;--ink:#06140f;--panel:#0d241b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:#fff;font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 20%,#164c35 0%,#091d15 48%,#030907 100%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;opacity:.12;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.top{padding:18px 6vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18}
+.brand{font-weight:900;letter-spacing:2px;color:var(--lime);font-size:13px}.pill{border:1px solid #ffffff35;border-radius:30px;padding:8px 13px;font-size:11px;letter-spacing:1px;color:#d7eee1}
+.hero{min-height:720px;padding:70px 6vw 60px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;max-width:1250px;margin:auto;position:relative}
+.kicker{color:var(--lime);font-size:12px;font-weight:800;letter-spacing:4px;text-transform:uppercase}
+h1{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(76px,13vw,166px);line-height:.78;margin:22px 0 18px;text-transform:uppercase;letter-spacing:-3px}
+h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px #eaffef}
+.subtitle{color:#b9d0c3;max-width:440px;line-height:1.7;font-size:15px}
+.date{display:flex;align-items:center;gap:13px;margin:30px 0}.date strong{font-family:'Barlow Condensed';font-size:42px;color:var(--gold)}.date small{display:block;color:#a9c2b4;letter-spacing:2px;font-size:10px;text-transform:uppercase}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--lime),var(--green));color:#06140f;text-decoration:none;padding:16px 23px;border-radius:5px;font-weight:900;letter-spacing:1px;box-shadow:0 12px 35px #00e67630;transition:.25s}
+.cta:hover{transform:translateY(-4px);box-shadow:0 18px 45px #00e67655}
+.visual{height:520px;position:relative;display:grid;place-items:center;perspective:900px}
+.glow{position:absolute;width:360px;height:360px;border-radius:50%;background:#00e67625;filter:blur(50px)}
+.ball{width:min(70vw,330px);aspect-ratio:1;border-radius:50%;position:relative;z-index:2;background:radial-gradient(circle at 30% 25%,#fff 0 5%,#dce7df 12%,#87978d 52%,#34463b 78%,#101c16 100%);box-shadow:inset -25px -28px 45px #0009,inset 12px 12px 30px #fff8,0 40px 80px #000b;transform:rotate(-18deg);animation:float 5s ease-in-out infinite}
+.ball:before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from 8deg at 50% 50%,transparent 0 34deg,#0b1710 35deg 40deg,transparent 41deg 72deg);opacity:.8;clip-path:circle(48%)}
+.ball:after{content:"10";position:absolute;inset:0;display:grid;place-items:center;font-family:'Barlow Condensed';font-weight:900;font-size:110px;color:#0b2619;text-shadow:3px 4px 0 #b5ff3c;transform:rotate(18deg)}
+.ring{position:absolute;width:440px;height:440px;border:1px solid #b7ff3c55;border-radius:50%;transform:rotateX(70deg) rotateZ(-20deg);box-shadow:0 0 30px #00e67620}
+.ring.two{width:500px;height:500px;border-color:#fff2;transform:rotateX(70deg) rotateZ(35deg)}
+.sticker{position:absolute;z-index:3;background:#f4d35e;color:#102017;padding:10px 15px;font-family:'Barlow Condensed';font-weight:900;font-size:20px;transform:rotate(8deg);right:0;top:70px;box-shadow:5px 7px 0 #0005}
+.sticker b{font-size:12px;display:block;letter-spacing:2px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-18deg)}50%{transform:translateY(-18px) rotate(-10deg)}}
+.section{max-width:1050px;margin:0 auto;padding:60px 6vw}
+.section-title{font-family:'Barlow Condensed';font-size:clamp(42px,7vw,72px);text-transform:uppercase;margin:0 0 12px}
+.section-title em{font-style:normal;color:var(--lime)}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.info{background:linear-gradient(145deg,#163b2a,#0a1d15);border:1px solid #ffffff17;padding:23px;border-radius:10px;min-height:145px;box-shadow:inset 0 1px #ffffff12}
+.info .icon{font-size:26px}.info small{display:block;color:#9ab9a7;font-size:10px;letter-spacing:2px;margin:15px 0 6px}.info strong{font-size:17px}
+.rsvp{max-width:760px;margin:35px auto 90px;padding:clamp(24px,5vw,48px);border-radius:15px;background:linear-gradient(145deg,#122f22,#081a12);border:1px solid #b7ff3c45;box-shadow:0 25px 90px #0007;position:relative;overflow:hidden}
+.rsvp:before{content:"";position:absolute;width:220px;height:220px;border:1px solid #b7ff3c20;border-radius:50%;right:-90px;top:-90px;box-shadow:0 0 0 25px #b7ff3c08,0 0 0 50px #b7ff3c05}
+.rsvp h2{font-family:'Barlow Condensed';font-size:50px;text-transform:uppercase;margin:0}.rsvp p{color:#abc6b5;line-height:1.6}
+form{position:relative;z-index:1;display:grid;gap:13px;margin-top:25px}
+label{font-size:11px;letter-spacing:1px;color:#c7e0d0;font-weight:700}
+input,select,textarea{width:100%;margin-top:7px;padding:15px 14px;border:1px solid #ffffff25;border-radius:5px;background:#06150f;color:white;font:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--lime);box-shadow:0 0 0 3px #b7ff3c18}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+button{border:0;background:linear-gradient(135deg,var(--lime),var(--green));color:#07170f;padding:17px;border-radius:5px;font-weight:900;letter-spacing:1px;font-size:13px;cursor:pointer;margin-top:5px}
+#result{display:none;margin-top:16px;padding:14px;background:#b7ff3c18;border:1px solid #b7ff3c66;border-radius:5px;color:#dfffce;line-height:1.5}
+footer{text-align:center;padding:28px;color:#769181;font-size:11px;letter-spacing:2px;border-top:1px solid #ffffff13}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:55px;min-height:auto}.visual{height:380px;grid-row:1}.ball{width:240px}.ring{width:330px;height:330px}.ring.two{width:370px;height:370px}.sticker{right:5%;top:35px}.hero-copy{padding-bottom:20px}.info-grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}h1{font-size:clamp(80px,22vw,130px)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">⚽ ARTHUR • 2027</div><div class="pill">FESTA DE ANIVERSÁRIO</div></header>
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="kicker">Você está convocado!</div>
+  <h1>Arthur<span>10</span></h1>
+  <p class="subtitle">Prepare a torcida: vem aí uma comemoração especial, com futebol, diversão e muita energia de camisa 10. Sua presença faz parte desse time!</p>
+  <div class="date"><strong>20 FEV</strong><div><small>SÁBADO • 2027</small><small>ANIVERSÁRIO DO ARTHUR</small></div></div>
+  <a class="cta" href="#confirmar">⚡ CONFIRMAR PRESENÇA</a>
+ </div>
+ <div class="visual" aria-label="Bola de futebol 3D temática">
+  <div class="glow"></div><div class="ring"></div><div class="ring two"></div><div class="ball"></div><div class="sticker">DIA DE JOGO<b>CAMISA 10</b></div>
+ </div>
+</section>
+<section class="section">
+ <div class="kicker">O grande jogo</div><h2 class="section-title">Bora fazer <em>história?</em></h2>
+ <div class="info-grid">
+  <div class="info"><div class="icon">📅</div><small>DATA</small><strong>20 de fevereiro de 2027</strong></div>
+  <div class="info"><div class="icon">📍</div><small>LOCAL</small><strong>Local a confirmar</strong></div>
+  <div class="info"><div class="icon">⏰</div><small>HORÁRIO</small><strong>Horário a confirmar</strong></div>
+ </div>
+</section>
+<section class="rsvp" id="confirmar">
+ <div class="kicker">Lista de convocados</div><h2>Vai entrar em campo?</h2>
+ <p>Preencha para avisar se vai à festa do Arthur. É rapidinho!</p>
+ <form id="form">
+  <label>SEU NOME<input id="nome" name="nome" placeholder="Digite seu nome" required maxlength="70"></label>
+  <div class="two">
+   <label>VAI COMPARECER?
+    <select id="presenca" required><option value="">Escolha uma opção</option><option>Sim, estarei lá!</option><option>Não vou conseguir ir</option></select>
+   </label>
+   <label>QUANTAS PESSOAS?
+    <select id="qtd"><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option><option>5 ou mais</option></select>
+   </label>
+  </div>
+  <label>RECADO PARA O ARTHUR (OPCIONAL)<textarea id="recado" rows="3" maxlength="180" placeholder="Deixe uma mensagem..."></textarea></label>
+  <button type="submit">ENVIAR CONFIRMAÇÃO →</button>
+ </form>
+ <div id="result" role="status"></div>
+</section>
+</main>
+<footer>ARTHUR • 20.02.2027 • QUE COMECE A FESTA! ⚽</footer>
+<script>
+document.getElementById('form').addEventListener('submit',function(e){
+ e.preventDefault();
+ const nome=document.getElementById('nome').value.trim();
+ const presenca=document.getElementById('presenca').value;
+ const qtd=document.getElementById('qtd').value;
+ const recado=document.getElementById('recado').value.trim();
+ const msg=`Confirmação - Aniversário do Arthur\nNome: ${nome}\nPresença: ${presenca}\nQuantidade: ${qtd}\nRecado: ${recado || 'Nenhum'}`;
+ const result=document.getElementById('result');
+ result.style.display='block';
+ result.textContent='Sua confirmação está pronta! Toque em “Compartilhar” para enviar pelo WhatsApp.';
+ const share=document.createElement('button');
+ share.type='button';share.textContent='COMPARTILHAR NO WHATSAPP';share.style.width='100%';
+ share.onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');
+ result.appendChild(document.createElement('br'));result.appendChild(share);
+});
+</script>
+</body></html>
